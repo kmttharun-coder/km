@@ -1,5 +1,5 @@
 // =========================================
-// 1. Dynamic Year & Theme Toggle
+// 1. Dynamic Year & Dark/Light Mode Toggle
 // =========================================
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -19,7 +19,7 @@ themeToggle.addEventListener("click", () => {
 });
 
 // =========================================
-// 2. Interactive Cursor Spotlight
+// 2. Mouse-Following Blue Spotlight
 // =========================================
 const spotlight = document.getElementById("cursorSpotlight");
 window.addEventListener("mousemove", (e) => {
