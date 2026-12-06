@@ -12,18 +12,20 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kmttharun-coder.github.io/THARUN-KM-PORTFOLIO/" />
 
-  <!-- Google Fonts -->
+  <!-- Unique Google Fonts: Syne + Plus Jakarta Sans + Fira Code -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Subtle Ambient Grid Background -->
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow glow-1" aria-hidden="true"></div>
-  <div class="bg-glow glow-2" aria-hidden="true"></div>
+  <!-- Unique Animated Neural Aurora & Dot-Matrix Background -->
+  <div class="bg-dots" aria-hidden="true"></div>
+  <div class="aurora aurora-1" aria-hidden="true"></div>
+  <div class="aurora aurora-2" aria-hidden="true"></div>
+  <div class="aurora aurora-3" aria-hidden="true"></div>
+  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
 
   <!-- Navigation -->
   <header class="navbar" id="navbar">
@@ -38,7 +40,6 @@
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#journey" class="nav-link">Journey</a>
         <a href="#contact" class="nav-link">Contact</a>
-        <!-- Put your PDF in assets/Tharun_KM_Resume.pdf -->
         <a href="assets/Tharun_KM_Resume.pdf" target="_blank" class="btn btn-sm btn-outline">Resume ↗</a>
       </nav>
 
@@ -88,13 +89,13 @@
           </div>
         </div>
 
-        <!-- Unique Interactive Code / Profile Card -->
+        <!-- Interactive Code / Profile Card -->
         <div class="hero-visual reveal">
           <div class="code-card">
             <div class="code-header">
-              <span class="dot red"></span>
-              <span class="dot amber"></span>
-              <span class="dot green"></span>
+              <span class="dot coral"></span>
+              <span class="dot gold"></span>
+              <span class="dot cyan"></span>
               <span class="code-filename">tharun_profile.py</span>
             </div>
             <pre class="code-body"><code><span class="kw">class</span> <span class="cls">Engineer</span>:
@@ -121,15 +122,15 @@
       <!-- Quick Stats Strip -->
       <div class="container stats-strip reveal">
         <div class="stat-item">
-          <span class="stat-num">3+</span>
+          <span class="stat-num c-cyan">3+</span>
           <span class="stat-label">End-to-End ML Projects</span>
         </div>
         <div class="stat-item">
-          <span class="stat-num">B.Tech</span>
+          <span class="stat-num c-coral">B.Tech</span>
           <span class="stat-label">AI & Data Science</span>
         </div>
         <div class="stat-item">
-          <span class="stat-num">AI + UI</span>
+          <span class="stat-num c-gold">AI + UI</span>
           <span class="stat-label">Hybrid Engineering Focus</span>
         </div>
       </div>
@@ -184,7 +185,7 @@
       </div>
     </section>
 
-    <!-- Technical Skills Section (Categorized Badges, No % Bars) -->
+    <!-- Technical Skills Section -->
     <section class="section" id="skills">
       <div class="container">
         <div class="section-header reveal">
@@ -195,7 +196,7 @@
 
         <div class="skills-grid">
           <div class="skill-category reveal">
-            <h3><span class="cat-dot mint"></span>AI & Data Science</h3>
+            <h3><span class="cat-dot cyan"></span>AI & Data Science</h3>
             <div class="badge-list">
               <span class="skill-badge">Python</span>
               <span class="skill-badge">Scikit-learn</span>
@@ -209,7 +210,7 @@
           </div>
 
           <div class="skill-category reveal">
-            <h3><span class="cat-dot amber"></span>Web & Programming</h3>
+            <h3><span class="cat-dot coral"></span>Web & Programming</h3>
             <div class="badge-list">
               <span class="skill-badge">C++</span>
               <span class="skill-badge">SQL</span>
@@ -221,7 +222,7 @@
           </div>
 
           <div class="skill-category reveal">
-            <h3><span class="cat-dot teal"></span>UI/UX & Developer Tools</h3>
+            <h3><span class="cat-dot gold"></span>UI/UX & Developer Tools</h3>
             <div class="badge-list">
               <span class="skill-badge">Figma</span>
               <span class="skill-badge">Wireframing</span>
@@ -244,7 +245,6 @@
           <p class="section-sub">Click "Case Study" on any project to view the problem, approach, and outcome.</p>
         </div>
 
-        <!-- Filter Buttons -->
         <div class="filter-bar reveal">
           <button class="filter-btn active" data-filter="all">All Projects</button>
           <button class="filter-btn" data-filter="ml">AI & Machine Learning</button>
@@ -252,16 +252,16 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: Loan Approval Prediction -->
+          <!-- Project 1 -->
           <article class="project-card reveal" data-category="ml">
-            <div class="project-thumb thumb-mint">
+            <div class="project-thumb thumb-cyan">
               <span class="project-type">CLASSIFICATION</span>
               <svg viewBox="0 0 240 110" class="project-svg" aria-hidden="true">
-                <rect x="20" y="65" width="28" height="30" rx="4" fill="#00E5B0" opacity="0.4"/>
-                <rect x="65" y="45" width="28" height="50" rx="4" fill="#00E5B0" opacity="0.7"/>
-                <rect x="110" y="25" width="28" height="70" rx="4" fill="#00E5B0"/>
-                <rect x="155" y="38" width="28" height="57" rx="4" fill="#FFB547"/>
-                <path d="M25 60 Q90 20 195 25" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="4 4" opacity="0.6"/>
+                <rect x="20" y="65" width="28" height="30" rx="4" fill="#00F0FF" opacity="0.35"/>
+                <rect x="65" y="45" width="28" height="50" rx="4" fill="#00F0FF" opacity="0.7"/>
+                <rect x="110" y="25" width="28" height="70" rx="4" fill="#00F0FF"/>
+                <rect x="155" y="38" width="28" height="57" rx="4" fill="#FF4D6D"/>
+                <path d="M25 60 Q90 20 195 25" stroke="#FFD166" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
               </svg>
             </div>
             <div class="project-body">
@@ -283,13 +283,220 @@
             </div>
           </article>
 
-          <!-- Project 2: Energy Consumption Prediction -->
+          <!-- Project 2 -->
           <article class="project-card reveal" data-category="ml">
-            <div class="project-thumb thumb-amber">
+            <div class="project-thumb thumb-gold">
               <span class="project-type">ENERGY ANALYTICS</span>
-              <!-- Tip: You can replace this SVG with <img src="energy.svg" alt="Energy Analytics"> -->
               <svg viewBox="0 0 240 110" class="project-svg" aria-hidden="true">
-                <polyline points="15,85 55,65 95,72 135,35 175,48 220,20" fill="none" stroke="#FFB547" stroke-width="3" stroke-linecap="round"/>
-                <circle cx="135" cy="35" r="5" fill="#00E5B0"/>
-                <circle cx="220" cy="20" r="5" fill="#FFB547"/>
-                <polygon points="118,52 106,74 116,74 112,92 128,68 118,68" fill="#00E5B0" opacity="0.
+                <polyline points="15,85 55,65 95,72 135,35 175,48 220,20" fill="none" stroke="#FFD166" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="135" cy="35" r="5" fill="#00F0FF"/>
+                <circle cx="220" cy="20" r="5" fill="#FF4D6D"/>
+                <polygon points="118,52 106,74 116,74 112,92 128,68 118,68" fill="#00F0FF" opacity="0.9"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Energy Consumption Prediction</h3>
+              <p>
+                Supervised ML pipeline that forecasts energy demand from historical consumption
+                features to support efficient load planning and cost reduction.
+              </p>
+              <div class="impact-line">
+                ⚡ End-to-end regression workflow &amp; trend forecasting
+              </div>
+              <div class="tech-tags">
+                <span>Python</span><span>Machine Learning</span><span>NumPy</span><span>Forecasting</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/kmttharun-coder" target="_blank" class="btn btn-sm btn-outline">GitHub ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="energy">Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="ml">
+            <div class="project-thumb thumb-coral">
+              <span class="project-type">SMART AGRICULTURE</span>
+              <svg viewBox="0 0 240 110" class="project-svg" aria-hidden="true">
+                <circle cx="120" cy="55" r="34" fill="none" stroke="#00F0FF" stroke-width="1.5" opacity="0.7"/>
+                <ellipse cx="120" cy="55" rx="16" ry="34" fill="none" stroke="#FF4D6D" stroke-width="1.2" opacity="0.6"/>
+                <line x1="86" y1="55" x2="154" y2="55" stroke="#00F0FF" stroke-width="1.2" opacity="0.5"/>
+                <path d="M20 85 Q70 50 120 65 T220 30" fill="none" stroke="#FFD166" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>AI-Based Smart Climate Analytics</h3>
+              <p>
+                Precision farming analytics framework combining climate indicators with AI insights
+                to guide crop planning, irrigation timing, and weather risk mitigation.
+              </p>
+              <div class="impact-line">
+                ⚡ Data-driven climate telemetry &amp; agricultural decision support
+              </div>
+              <div class="tech-tags">
+                <span>AI</span><span>Climate Analytics</span><span>Precision Farming</span><span>Data Viz</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/kmttharun-coder" target="_blank" class="btn btn-sm btn-outline">GitHub ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="climate">Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="uiux">
+            <div class="project-thumb thumb-tri">
+              <span class="project-type">UI / UX DESIGN</span>
+              <svg viewBox="0 0 240 110" class="project-svg" aria-hidden="true">
+                <rect x="35" y="18" width="110" height="74" rx="8" fill="#111124" stroke="#00F0FF" stroke-width="1.5"/>
+                <rect x="47" y="32" width="42" height="10" rx="3" fill="#FF4D6D" opacity="0.9"/>
+                <rect x="47" y="50" width="85" height="28" rx="4" fill="#1C1C38"/>
+                <rect x="160" y="26" width="46" height="66" rx="8" fill="#111124" stroke="#FFD166" stroke-width="1.5"/>
+                <circle cx="183" cy="52" r="10" fill="#00F0FF" opacity="0.75"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Analytics Dashboards &amp; Mobile UI</h3>
+              <p>
+                Collection of high-contrast data dashboards, responsive landing pages, mobile app
+                screens, and interactive Figma wireframes built for clarity.
+              </p>
+              <div class="impact-line">
+                ⚡ Focused on clean visual hierarchy &amp; usable data layouts
+              </div>
+              <div class="tech-tags">
+                <span>Figma</span><span>Wireframing</span><span>Dashboards</span><span>Prototyping</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-sm btn-outline">Request Figma ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="uiux">Case Study</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Training Timeline -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">BACKGROUND</span>
+          <h2 class="section-title">Education &amp; Training</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <span class="timeline-dot cyan-dot"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2023 — Present</span>
+              <h3>B.Tech in Artificial Intelligence &amp; Data Science</h3>
+              <p class="timeline-org">Er. Perumal Manimekalai College of Engineering (PMC Tech)</p>
+              <p>Coursework in Machine Learning, Data Structures, Cloud Computing, Microcontrollers, and Intelligent Systems.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot coral-dot"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">May 2026 — Aug 2026</span>
+              <h3>IBM &amp; IIT Bombay Technical Training Program</h3>
+              <p class="timeline-org">Industry-Academia Certification Track</p>
+              <p>Completed structured technical training focused on applied AI workflows, data analysis, and modern software practices.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot gold-dot"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2025 — 2026</span>
+              <h3>Machine Learning &amp; Data Science Projects</h3>
+              <p class="timeline-org">Hands-on Portfolio &amp; Internship Preparation</p>
+              <p>Built classification, regression, and climate analytics projects using Python, Scikit-learn, Pandas, and GitHub workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-info">
+            <span class="section-tag">LET'S CONNECT</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <p>
+              Looking for an enthusiastic AI &amp; Data Science intern or fresher who cares about both
+              model accuracy and clean design? Let's talk.
+            </p>
+
+            <div class="email-copy-row">
+              <code id="emailText">kmttharun@gmail.com</code>
+              <button class="btn btn-sm btn-primary" id="copyEmailBtn">Copy Email</button>
+            </div>
+
+            <div class="contact-links">
+              <a href="https://github.com/kmttharun-coder" target="_blank" class="btn btn-sm btn-outline">GitHub ↗</a>
+              <a href="https://www.linkedin.com/" target="_blank" class="btn btn-sm btn-outline">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Recruiter / Hiring Manager" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="name@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Tell me about the role or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Send Message ↗</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Tharun K M. Designed &amp; built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">✕</button>
+      <span class="section-tag" id="modalTag">PROJECT</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <div class="modal-section">
+        <h4>Problem Statement</h4>
+        <p id="modalProblem"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Technical Approach</h4>
+        <p id="modalApproach"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Key Outcome</h4>
+        <p id="modalOutcome"></p>
+      </div>
+      <div class="modal-footer">
+        <a href="https://github.com/kmttharun-coder" target="_blank" id="modalGithub" class="btn btn-primary btn-sm">View Code on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
