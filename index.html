@@ -1,185 +1,295 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Tharun K M - AI & Data Science student, exploring machine learning, data science and UI/UX design." />
-  <title>Tharun K M | Portfolio</title>
+  <title>Tharun K M | AI & Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Tharun K M — B.Tech Artificial Intelligence & Data Science student building machine learning models, data analytics pipelines, and clean UI/UX." />
+
+  <!-- Open Graph tags for LinkedIn & WhatsApp previews -->
+  <meta property="og:title" content="Tharun K M | AI & Data Science Portfolio" />
+  <meta property="og:description" content="Machine Learning, Data Science & UI/UX projects by Tharun K M." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kmttharun-coder.github.io/THARUN-KM-PORTFOLIO/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Subtle Ambient Grid Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
 
-  <header class="navbar">
-    <a href="#home" class="logo">TKM<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav-links">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#design">Design</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span>Tharun<span class="accent">.km</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <!-- Put your PDF in assets/Tharun_KM_Resume.pdf -->
+        <a href="assets/Tharun_KM_Resume.pdf" target="_blank" class="btn btn-sm btn-outline">Resume ↗</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle Light/Dark Mode" title="Toggle Theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+        <button class="icon-btn hamburger" id="menuToggle" aria-label="Open Menu">
+          ☰
+        </button>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section id="home" class="hero">
-      <div class="hero-content">
-        <p class="greeting">Hello, I'm</p>
-        <h1>Tharun K M</h1>
-        <h2 class="typing-text"><span id="typed"></span><span class="cursor">|</span></h2>
-        <p class="hero-desc">
-          4th-year B.Tech student in Artificial Intelligence and Data Science,
-          building smart systems and designing clean, user-friendly experiences.
-        </p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">View My Work</a>
-          <a href="#contact" class="btn btn-outline">Contact Me</a>
-        </div>
-      </div>
-    </section>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            Open to AI/ML & Data Science Internships / Roles
+          </div>
 
-    <section id="about" class="section">
-      <h2 class="section-title">About <span>Me</span></h2>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>
-            I'm a 4th-year student of Artificial Intelligence and Data Science at
-            Krishnagiri, Tamil Nadu. I enjoy turning raw data into useful insights
-            and building models that solve real problems.
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1 class="hero-title">Tharun K M</h1>
+          <h2 class="hero-subtitle">
+            <span id="typingText">AI & Data Science Engineer</span><span class="cursor">|</span>
+          </h2>
+
+          <p class="hero-desc">
+            B.Tech Artificial Intelligence & Data Science student turning raw data into
+            accurate predictive models and clean, human-centered digital interfaces.
           </p>
-          <p>
-            Alongside AI and machine learning, I'm learning UI/UX design, because
-            the best technology is the one people can actually use.
-          </p>
-        </div>
-        <div class="info-cards reveal">
-          <div class="info-card">
-            <h3>Education</h3>
-            <p>B.Tech, Artificial Intelligence and Data Science</p>
-          </div>
-          <div class="info-card">
-            <h3>Location</h3>
-            <p>Krishnagiri, Tamil Nadu, India</p>
-          </div>
-          <div class="info-card">
-            <h3>Interests</h3>
-            <p>AI/ML, Data Science, UI/UX Design</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="skills" class="section section-alt">
-      <h2 class="section-title">My <span>Skills</span></h2>
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <h3>AI / Machine Learning</h3>
-          <div class="skill-bar"><span style="--level: 75%"></span></div>
-          <p class="skill-tags">Python, Scikit-learn, Neural Networks</p>
-        </div>
-        <div class="skill-card reveal">
-          <h3>Data Science</h3>
-          <div class="skill-bar"><span style="--level: 80%"></span></div>
-          <p class="skill-tags">Pandas, NumPy, Data Visualization</p>
-        </div>
-        <div class="skill-card reveal">
-          <h3>UI / UX Design</h3>
-          <div class="skill-bar"><span style="--level: 65%"></span></div>
-          <p class="skill-tags">Figma, Wireframing, Prototyping</p>
-        </div>
-        <div class="skill-card reveal">
-          <h3>Web Development</h3>
-          <div class="skill-bar"><span style="--level: 60%"></span></div>
-          <p class="skill-tags">HTML, CSS, JavaScript, Git</p>
-        </div>
-      </div>
-    </section>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore My Projects ↗</a>
+            <a href="assets/Tharun_KM_Resume.pdf" target="_blank" class="btn btn-secondary">Download Resume</a>
+          </div>
 
-    <section id="projects" class="section">
-      <h2 class="section-title">Featured <span>Projects</span></h2>
-      <div class="projects-grid">
-        <article class="project-card reveal">
-          <div class="project-img">01</div>
-          <div class="project-body">
-            <h3>Project One</h3>
-            <p>Short description of what this project does and the problem it solves.</p>
-            <div class="tags"><span>Python</span><span>Machine Learning</span></div>
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noopener">Live Demo</a>
-              <a href="#" target="_blank" rel="noopener">GitHub</a>
+          <div class="social-strip">
+            <a href="https://github.com/kmttharun-coder" target="_blank" rel="noopener">GitHub ↗</a>
+            <span>•</span>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <span>•</span>
+            <a href="#contact">kmttharun@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Unique Interactive Code / Profile Card -->
+        <div class="hero-visual reveal">
+          <div class="code-card">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot amber"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">tharun_profile.py</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">class</span> <span class="cls">Engineer</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="self">self</span>):
+        <span class="self">self</span>.name = <span class="str">"Tharun K M"</span>
+        <span class="self">self</span>.degree = <span class="str">"B.Tech AI &amp; DS"</span>
+        <span class="self">self</span>.location = <span class="str">"Krishnagiri, IN"</span>
+        <span class="self">self</span>.focus = [
+            <span class="str">"Machine Learning"</span>,
+            <span class="str">"Data Analytics"</span>,
+            <span class="str">"UI/UX Design"</span>
+        ]
+
+    <span class="kw">def</span> <span class="fn">mission</span>(<span class="self">self</span>):
+        <span class="kw">return</span> <span class="str">"Build data-driven solutions."</span></code></pre>
+            <div class="code-footer">
+              <span class="mono-tag">Python 3.12</span>
+              <span class="mono-tag accent-tag">Status: Ready to Build</span>
             </div>
           </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-img">02</div>
-          <div class="project-body">
-            <h3>Project Two</h3>
-            <p>Short description of what this project does and the problem it solves.</p>
-            <div class="tags"><span>Pandas</span><span>Visualization</span></div>
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noopener">Live Demo</a>
-              <a href="#" target="_blank" rel="noopener">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-img">03</div>
-          <div class="project-body">
-            <h3>Project Three</h3>
-            <p>Short description of what this project does and the problem it solves.</p>
-            <div class="tags"><span>Figma</span><span>UI/UX</span></div>
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noopener">Live Demo</a>
-              <a href="#" target="_blank" rel="noopener">GitHub</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="design" class="section section-alt">
-      <h2 class="section-title">UI/UX <span>Design</span></h2>
-      <p class="section-sub reveal">
-        Design is how I make complex ideas simple. Here are a few things I'm working on.
-      </p>
-      <div class="design-grid">
-        <div class="design-item reveal">Mobile App Screens</div>
-        <div class="design-item reveal">Landing Pages</div>
-        <div class="design-item reveal">Dashboard Layouts</div>
-        <div class="design-item reveal">Prototypes</div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <h2 class="section-title">Get In <span>Touch</span></h2>
-      <p class="section-sub reveal">
-        Have a project, an idea, or an opportunity? Let's talk.
-      </p>
-      <form class="contact-form reveal" id="contactForm">
-        <div class="form-row">
-          <input type="text" name="name" placeholder="Your Name" required />
-          <input type="email" name="email" placeholder="Your Email" required />
         </div>
-        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-        <p class="form-status" id="formStatus"></p>
-      </form>
-      <div class="socials reveal">
-        <a href="mailto:kmttharun@gmail.com">Email</a>
-        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="#" target="_blank" rel="noopener">GitHub</a>
+      </div>
+
+      <!-- Quick Stats Strip -->
+      <div class="container stats-strip reveal">
+        <div class="stat-item">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">End-to-End ML Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">B.Tech</span>
+          <span class="stat-label">AI & Data Science</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">AI + UI</span>
+          <span class="stat-label">Hybrid Engineering Focus</span>
+        </div>
       </div>
     </section>
-  </main>
 
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Tharun K M. Built with HTML, CSS and JavaScript.</p>
-  </footer>
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">GET TO KNOW ME</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
 
-  <script src="script.js"></script>
-</body>
-</html>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am a 4th-year <strong>B.Tech Artificial Intelligence & Data Science</strong> student
+              at <strong>Er. Perumal Manimekalai College of Engineering (PMC Tech)</strong>, based in
+              Krishnagiri, Tamil Nadu.
+            </p>
+            <p>
+              My strength lies at the intersection of <strong>data and design</strong>: I enjoy cleaning
+              messy datasets, training and evaluating machine learning models, and presenting complex
+              analytical insights through clean, intuitive user interfaces.
+            </p>
+          </div>
+
+          <div class="about-cards reveal">
+            <div class="info-card">
+              <span class="info-icon">🎓</span>
+              <div>
+                <h4>Education</h4>
+                <p>B.Tech — Artificial Intelligence & Data Science (PMC Tech)</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">📍</span>
+              <div>
+                <h4>Location</h4>
+                <p>Krishnagiri / Hosur, Tamil Nadu, India</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">⚡</span>
+              <div>
+                <h4>Core Interests</h4>
+                <p>Predictive Modeling · Data Visualization · UI/UX Prototyping</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section (Categorized Badges, No % Bars) -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">TECHNICAL ARSENAL</span>
+          <h2 class="section-title">Skills & Tools</h2>
+          <p class="section-sub">Technologies I use to build models, analyze data, and ship interfaces.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category reveal">
+            <h3><span class="cat-dot mint"></span>AI & Data Science</h3>
+            <div class="badge-list">
+              <span class="skill-badge">Python</span>
+              <span class="skill-badge">Scikit-learn</span>
+              <span class="skill-badge">Pandas</span>
+              <span class="skill-badge">NumPy</span>
+              <span class="skill-badge">Matplotlib</span>
+              <span class="skill-badge">Seaborn</span>
+              <span class="skill-badge">Neural Networks</span>
+              <span class="skill-badge">Feature Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <h3><span class="cat-dot amber"></span>Web & Programming</h3>
+            <div class="badge-list">
+              <span class="skill-badge">C++</span>
+              <span class="skill-badge">SQL</span>
+              <span class="skill-badge">HTML5</span>
+              <span class="skill-badge">CSS3</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <h3><span class="cat-dot teal"></span>UI/UX & Developer Tools</h3>
+            <div class="badge-list">
+              <span class="skill-badge">Figma</span>
+              <span class="skill-badge">Wireframing</span>
+              <span class="skill-badge">Prototyping</span>
+              <span class="skill-badge">Git & GitHub</span>
+              <span class="skill-badge">Google Colab</span>
+              <span class="skill-badge">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PROOF OF WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-sub">Click "Case Study" on any project to view the problem, approach, and outcome.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="ml">AI & Machine Learning</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Loan Approval Prediction -->
+          <article class="project-card reveal" data-category="ml">
+            <div class="project-thumb thumb-mint">
+              <span class="project-type">CLASSIFICATION</span>
+              <svg viewBox="0 0 240 110" class="project-svg" aria-hidden="true">
+                <rect x="20" y="65" width="28" height="30" rx="4" fill="#00E5B0" opacity="0.4"/>
+                <rect x="65" y="45" width="28" height="50" rx="4" fill="#00E5B0" opacity="0.7"/>
+                <rect x="110" y="25" width="28" height="70" rx="4" fill="#00E5B0"/>
+                <rect x="155" y="38" width="28" height="57" rx="4" fill="#FFB547"/>
+                <path d="M25 60 Q90 20 195 25" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="4 4" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Loan Approval Prediction</h3>
+              <p>
+                Built and compared Logistic Regression, Decision Tree, and Random Forest classifiers
+                with data preprocessing and feature importance visualization.
+              </p>
+              <div class="impact-line">
+                ⚡ Compared 3 ML classifiers &amp; visualized key approval drivers
+              </div>
+              <div class="tech-tags">
+                <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Seaborn</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/kmttharun-coder" target="_blank" class="btn btn-sm btn-outline">GitHub ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="loan">Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Energy Consumption Prediction -->
+          <article class="project-card reveal" data-category="ml">
+            <div class="project-thumb thumb-amber">
+              <span class="project-type">ENERGY ANALYTICS</span>
+              <!-- Tip: You can replace this SVG with <img src="energy.svg" alt="Energy Analytics"> -->
+              <svg viewBox="0 0 240 110" class="project-svg" aria-hidden="true">
+                <polyline points="15,85 55,65 95,72 135,35 175,48 220,20" fill="none" stroke="#FFB547" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="135" cy="35" r="5" fill="#00E5B0"/>
+                <circle cx="220" cy="20" r="5" fill="#FFB547"/>
+                <polygon points="118,52 106,74 116,74 112,92 128,68 118,68" fill="#00E5B0" opacity="0.
