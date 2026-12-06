@@ -19,21 +19,28 @@ themeToggle.addEventListener("click", () => {
 });
 
 // =========================================
-// 2. Mobile Menu Toggle
+// 2. Interactive Cursor Spotlight
+// =========================================
+const spotlight = document.getElementById("cursorSpotlight");
+window.addEventListener("mousemove", (e) => {
+  if (!spotlight) return;
+  spotlight.style.left = `${e.clientX}px`;
+  spotlight.style.top = `${e.clientY}px`;
+});
+
+// =========================================
+// 3. Mobile Menu Toggle
 // =========================================
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", () => {
-  navLinks.classList.toggle("open");
-});
-
+menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
 document.querySelectorAll(".nav-link").forEach((link) => {
   link.addEventListener("click", () => navLinks.classList.remove("open"));
 });
 
 // =========================================
-// 3. Typing Effect in Hero
+// 4. Typing Effect in Hero
 // =========================================
 const roles = [
   "AI & Data Science Engineer",
@@ -64,7 +71,7 @@ function typeLoop() {
 typeLoop();
 
 // =========================================
-// 4. Project Category Filter
+// 5. Project Category Filter
 // =========================================
 const filterBtns = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
@@ -83,7 +90,7 @@ filterBtns.forEach((btn) => {
 });
 
 // =========================================
-// 5. Project Case Study Modal
+// 6. Project Case Study Modal
 // =========================================
 const caseStudies = {
   loan: {
@@ -156,15 +163,11 @@ function closeModal() {
 }
 
 closeModalBtn.addEventListener("click", closeModal);
-modal.addEventListener("click", (e) => {
-  if (e.target === modal) closeModal();
-});
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") closeModal();
-});
+modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
 
 // =========================================
-// 6. One-Click Email Copy + Contact Form
+// 7. One-Click Email Copy + Contact Form
 // =========================================
 const toast = document.getElementById("toast");
 
@@ -198,7 +201,7 @@ document.getElementById("contactForm").addEventListener("submit", (e) => {
 });
 
 // =========================================
-// 7. Scroll Reveal Animation
+// 8. Scroll Reveal Animation
 // =========================================
 const observer = new IntersectionObserver(
   (entries) => {
